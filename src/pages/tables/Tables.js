@@ -4,7 +4,7 @@ import { makeStyles } from "@material-ui/styles";
 import MUIDataTable from "mui-datatables";
 import {BorderAll as TableIcon} from "@material-ui/icons"
 
-// components
+// componentsa
 import PageTitle from "../../components/PageTitle";
 import Widget from "../../components/Widget";
 import Table from "../dashboard/components/Table/Table";
