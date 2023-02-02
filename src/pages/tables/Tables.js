@@ -2,6 +2,7 @@ import React from "react";
 import { Grid } from "@material-ui/core";
 import { makeStyles } from "@material-ui/styles";
 import MUIDataTable from "mui-datatables";
+import {BorderAll as TableIcon} from "@material-ui/icons"
 
 // components
 import PageTitle from "../../components/PageTitle";
@@ -49,7 +50,11 @@ export default function Tables() {
             data={datatableData}
             columns={["Name", "Company", "City", "State"]}
             options={{
-              filterType: "checkbox",
+              customToolbar:()=>{
+                return<div>hello</div>
+              },
+              filterType: "textField",
+              onRowClick: ()=>{console.log('click')}
             }}
           />
         </Grid>
